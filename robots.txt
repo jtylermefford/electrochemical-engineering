@@ -1,0 +1,5 @@
+# These notes are deliberately kept out of search results.
+# Crawling is allowed so that search engines can read the "noindex" tag on every page;
+# blocking crawling here would hide that tag and could let bare links appear in results.
+User-agent: *
+Allow: /
